@@ -42,8 +42,7 @@ export function ServicePage({ service }: { service: Service }) {
   const isMarketingLeaf = service.id.startsWith("dm-");
   const isMarketingFamily = isMarketingHub || isMarketingLeaf;
   const isAiHub = service.id === "ai";
-  const isAiLeaf =
-    service.id.startsWith("ai-") && service.id !== "ai-voice";
+  const isAiLeaf = service.id.startsWith("ai-") && service.id !== "ai-voice";
   const isAiFamily = isAiHub || isAiLeaf;
   const isDesignHub = service.id === "design";
   const isDesignLeaf = service.id.startsWith("design-");
@@ -105,6 +104,7 @@ export function ServicePage({ service }: { service: Service }) {
   let section = 1;
   const take = () => padIndex(section++);
 
+  const aiOverviewIndex = isAiHub ? take() : "";
   const problemsIndex = service.page.problems ? take() : "";
   const selectedWorkIndex = service.page.selectedWork ? take() : "";
   const capabilitiesIndex = service.page.capabilities ? take() : "";
@@ -143,10 +143,10 @@ export function ServicePage({ service }: { service: Service }) {
         {service.id === "ecommerce" && (
           <section
             aria-label="Shopify specialist path"
-            className="surface-page relative border-b border-line py-10 md:py-12"
+            className="surface-page border-line relative border-b py-10 md:py-12"
           >
             <div className="mx-auto max-w-[1600px] px-5 md:px-10">
-              <p className="max-w-[720px] text-[15.5px] leading-relaxed text-mist">
+              <p className="text-mist max-w-[720px] text-[15.5px] leading-relaxed">
                 Looking specifically for{" "}
                 <Link
                   href={getServicePath(getServiceById("shopify")!)}
@@ -163,8 +163,8 @@ export function ServicePage({ service }: { service: Service }) {
                 >
                   Shopify service hub
                 </Link>{" "}
-                for store design, migrations, apps, integrations, headless/B2B,
-                and ongoing support.
+                for store design, migrations, apps, integrations, headless/B2B, and
+                ongoing support.
               </p>
             </div>
           </section>
@@ -172,6 +172,9 @@ export function ServicePage({ service }: { service: Service }) {
 
         {skipGenericCore ? (
           <>
+            {isAiHub && (
+              <ServiceOverview service={service} sectionIndex={aiOverviewIndex} />
+            )}
             {service.page.problems && (
               <ServiceProblems
                 problems={service.page.problems}
@@ -303,15 +306,9 @@ export function ServicePage({ service }: { service: Service }) {
                 }
               />
             )}
-            <ServiceDeliverables
-              service={service}
-              sectionIndex={deliverablesIndex}
-            />
+            <ServiceDeliverables service={service} sectionIndex={deliverablesIndex} />
             <ServiceProcess service={service} sectionIndex={processIndex} />
-            <ServiceRelatedWork
-              service={service}
-              sectionIndex={relatedWorkIndex}
-            />
+            <ServiceRelatedWork service={service} sectionIndex={relatedWorkIndex} />
             {service.page.industries && (
               <ServiceIndustries
                 industries={service.page.industries}
@@ -361,9 +358,7 @@ export function ServicePage({ service }: { service: Service }) {
             ctaLabel="Discuss Your Project"
             service="digital-marketing"
             capability={isMarketingLeaf ? service.name : undefined}
-            source={
-              isMarketingHub ? "digital-marketing-hub" : "digital-marketing-leaf"
-            }
+            source={isMarketingHub ? "digital-marketing-hub" : "digital-marketing-leaf"}
           />
         ) : isAiFamily ? (
           <ContactInvite
@@ -388,6 +383,9 @@ export function ServicePage({ service }: { service: Service }) {
         ) : (
           <ContactInvite
             sectionIndex={contactIndex}
+            heading={service.page.contactHeading}
+            intro={service.page.contactIntro}
+            workLinkLabel={service.page.contactWorkLabel}
             service={contactServiceParamForId(service.id) || service.name}
             source={`service-${service.id}`}
           />

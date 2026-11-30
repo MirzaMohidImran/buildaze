@@ -225,142 +225,204 @@ export const developmentLeaves: Service[] = [
     page: base({
       metaTitle: "Custom Software Development Services | Buildaze",
       metaDescription:
-        "Build custom business software with Buildaze. Operational tooling and workflow systems scoped around how your team actually works.",
-      eyebrow: "Custom business software",
-      headline: "Custom software for the workflows off-the-shelf tools miss.",
+        "Buildaze develops custom software for business operations, from internal tools and workflow automation to system integrations and documented handover.",
+      eyebrow: "Custom Business Software",
+      headline: "Custom Software Development for Business Operations",
       subheadline:
-        "When spreadsheets, disconnected SaaS tools or manual steps cannot support the operation, we scope software around the real workflow — with clear ownership after handover.",
-      ctaLabel: "Discuss Custom Software",
-      secondaryCtaLabel: "Back to Development",
+        "Buildaze designs and builds software around the way your team works. Put requests, approvals and exceptions in one workflow, connect the systems you already use, and give your team the documentation it needs to run the software after launch.",
+      ctaLabel: "Discuss Your Software Project",
+      secondaryCtaLabel: "View Case Studies",
       problems: {
         eyebrow: "Software starting points",
-        headline: "When the process needs its own system",
+        headline: "When Should You Build Custom Software?",
         intro: [
-          "Use this service for custom operational software. Multi-tenant commercial products may fit SaaS Development. Dashboard-led internal tools may fit Web Applications.",
+          "Custom software makes sense when an important workflow has rules, permissions or integrations that your existing tools cannot support. If a standard product or an integration can cover the workflow, start there.",
         ],
         problems: [
           {
             id: "manual",
             index: "01",
-            name: "Critical work still runs on spreadsheets and inbox threads",
-            title: "Software that matches the real process.",
+            name: "Spreadsheets and email",
+            title: "Give requests and approvals a clear owner",
             description:
-              "Map the workflow, exceptions and permissions before choosing a build.",
+              "If a purchase request moves through a spreadsheet, email and chat, create a single place to see who owns it, who can approve it and where exceptions go.",
             enquiryHref: enquiry(
               "Software Development",
               "Replace spreadsheet-heavy workflow",
             ),
+            ctaLabel: "Discuss an Approval Workflow",
           },
           {
             id: "tools",
             index: "02",
-            name: "Existing tools do not fit the operation",
-            title: "Scoped custom tooling instead of forced fit.",
+            name: "Disconnected systems",
+            title: "Connect the tools your team already uses",
             description:
-              "We confirm whether customization, integration or a new system is the clearer path.",
+              "If your CRM holds customer records and another tool handles fulfillment, decide which system owns each field and what should happen when a sync fails.",
             enquiryHref: enquiry(
               "Software Development",
               "Off-the-shelf tools do not fit",
             ),
+            ctaLabel: "Discuss a System Integration",
           },
           {
             id: "ownership",
             index: "03",
-            name: "You need ownership, not another locked platform",
-            title: "Handover of agreed custom work.",
+            name: "Hard-to-maintain software",
+            title: "Improve the system your team depends on",
             description:
-              "Access, documentation and deployment notes are part of delivery.",
+              "If an existing app is hard to update, review its code, data and integrations to see whether a focused improvement or a phased replacement fits the workflow.",
             enquiryHref: enquiry(
               "Software Development",
               "Need owned custom software",
             ),
+            ctaLabel: "Discuss an Existing System",
           },
         ],
-        closingTitle: "Need a customer-facing product?",
+        closingTitle: "Start with one workflow",
         closingBody:
-          "Commercial multi-tenant products belong on SaaS Development. Mobile apps and internal web applications have dedicated pages.",
-        ctaLabel: "Discuss software",
+          "Tell us which users are involved, where work stalls and what a useful first release would change. We can use that to define the first scope.",
+        ctaLabel: "Discuss Your Software Project",
         ctaHref: enquiry("Software Development"),
       },
-      overviewTitle: "What custom software development covers",
+      overviewTitle: "What Is Custom Software Development?",
       overview: [
-        "Custom software owns operational systems and workflow tooling that are not primarily a marketing website, Shopify storefront or multi-tenant SaaS product.",
-        "We start from the workflow: users, exceptions, integrations and what “done” means. Stack choices follow the problem.",
-        "Published case studies show Buildaze delivering production copilots and operational tooling — metrics remain tied to those project pages.",
+        "Custom software development is the design, build and testing of software for a specific organization or workflow. Buildaze focuses on operational systems such as approval tools, staff-facing applications and integrations that connect existing business software.",
+        "We map who can create, review and approve records, which system owns each data item and how the team handles exceptions. That gives you a way to check that the build supports the real workflow before it goes live.",
+        [
+          "If you are building a subscription product for multiple customer organizations, explore our ",
+          {
+            type: "link",
+            href: "/services/saas-development",
+            label: "SaaS development services",
+          },
+          " for onboarding, billing and tenant-level permissions.",
+        ],
       ],
-      solutionsTitle: "Software work we deliver",
+      solutionsTitle: "Custom Software We Build and Integrate",
       solutions: [
-        "Internal operational systems",
-        "Workflow and decision-support tooling",
-        "Integrations with existing systems",
-        "Role-aware access where required",
-        "Handover-ready custom builds",
+        "Internal tools for tracking requests, cases and work queues",
+        "Approval workflows with routing, status updates and exception handling",
+        "API integrations between existing business systems, subject to access and feasibility",
+        "Role-based permissions for staff, reviewers and administrators where needed",
+        "Targeted improvements or phased replacement for existing operational software",
       ],
+      deliverablesHeading: "What You Receive",
       deliverables: [
-        "Scoped software design and implementation",
-        "Working workflows for prioritized use cases",
-        "Integration work in agreed scope",
-        "Documentation and access at handover",
+        "Written scope with workflows, deliverables and acceptance criteria",
+        "Working software for the agreed release",
+        "Integration and permission checks for the scenarios in scope",
+        "Source code, agreed access and operating documentation at handover",
       ],
+      includedHeading: "What We Plan Before the Build",
       included: [
-        "Workflow discovery",
-        "Written scope and exclusions",
-        "Build with progress reviews",
-        "Practical ownership handover",
+        "Which workflows and users belong in the first release",
+        "Which systems stay in place and what data they need to share",
+        "How approvals, exceptions and integration failures should be handled",
+        "Who will own deployment, updates and support after launch",
       ],
       stackTags: [
-        "Custom software",
-        "APIs",
-        "Workflow tooling",
-        "Full code ownership",
+        "Internal Tools",
+        "Workflow Automation",
+        "API Integrations",
+        "Documented Handover",
       ],
+      processTitle: "How We Scope, Build and Hand Over Your Software",
       process: [
         {
           index: "01",
-          name: "Map the workflow",
-          duration: "Scoped",
-          description: "Users, exceptions, data and success criteria.",
+          name: "Map the current workflow",
+          duration: "Discovery",
+          description:
+            "Walk through the process with the people who use it. Identify handoffs, exceptions, source systems and what the first release needs to accomplish.",
         },
         {
           index: "02",
-          name: "Design the system",
-          duration: "Scoped",
-          description: "Architecture, permissions and integration boundaries.",
+          name: "Agree on the first release",
+          duration: "Scope",
+          description:
+            "Define what to build or integrate, which roles need access, how existing data will be handled and which scenarios the software must pass.",
         },
         {
           index: "03",
-          name: "Build",
-          duration: "Scoped",
-          description: "Implement prioritized workflows with reviews.",
+          name: "Build and test with your team",
+          duration: "Delivery",
+          description:
+            "Review working versions as the project progresses. Test realistic requests, access rules and integration failures before release.",
         },
         {
           index: "04",
-          name: "Hand over",
-          duration: "Scoped",
-          description: "Access, docs and operating notes for agreed custom work.",
+          name: "Launch and transfer ownership",
+          duration: "Handover",
+          description:
+            "Release through the agreed process and hand over the scoped code, documentation and access. Define maintenance responsibilities if ongoing support is part of the engagement.",
         },
       ],
-      relatedWorkIds: ["underwriting-copilot", "support-copilot"],
+      relatedWorkIds: ["support-copilot", "underwriting-copilot"],
+      relatedWorkTitle: "Custom Software Case Studies",
+      relatedWorkCtaLabel: "View All Case Studies",
+      relatedWorkDescriptions: {
+        "support-copilot":
+          "Buildaze connected live account information to the support workflow so agents could review drafted replies with the relevant customer context.",
+        "underwriting-copilot":
+          "Buildaze built a claims triage tool that summarizes documents and highlights risk signals while keeping the source evidence available to underwriters.",
+      },
+      relatedServicesTitle: "Related Development Services",
+      relatedServiceDescriptions: {
+        development:
+          "Explore website, app and software development for projects that span more than one service.",
+        "dev-web-apps":
+          "Build a browser-based application, reporting dashboard or portal for a defined group of users.",
+        "dev-app":
+          "Build a mobile app around tasks users need to complete on a phone or tablet.",
+        saas: "Build a subscription product with customer onboarding, billing and account-level permissions.",
+        ai: "Explore AI applications, assistants and automation for specific business workflows.",
+      },
+      contactHeading: "Discuss Your Custom Software Project",
+      contactIntro:
+        "Tell us who will use the software, what slows the workflow down today and which systems need to stay in place. If you already have a process map or an example request, include it with your inquiry. A short description is enough to start.",
+      contactWorkLabel: "View Our Case Studies",
       faqs: [
         {
-          question: "How is custom software different from SaaS development?",
+          question: "How much does custom software development cost?",
           answer:
-            "SaaS Development focuses on multi-tenant commercial products with billing and customer onboarding. Custom software focuses on operational systems and workflow tooling for your organization or a defined user group.",
+            "Cost depends on the number of workflows, user roles and integrations, plus any data migration or launch requirements. Buildaze agrees the scope and cost after reviewing those dependencies. If budget is fixed, we can define which workflow should be included in the first release.",
         },
         {
-          question: "Will you invent a fixed price or timeline on this page?",
+          question: "How long does a custom software project take?",
           answer:
-            "No. Timelines and commercial terms follow discovery and written scope.",
+            "The timeline depends on what the first release needs to do, how quickly your team can provide access and feedback, and how much integration or migration testing is needed. We agree milestones once we understand the scope and dependencies.",
         },
         {
-          question: "Can AI features be part of custom software?",
+          question: "Can you connect the software to our existing systems?",
           answer:
-            "Yes, when they support the workflow. Dedicated AI product surfaces also have AI service pages.",
+            "Yes, when the current tools provide suitable APIs or another supported way to exchange data. We check permissions, field mappings and which system should own each record. The scope also covers what users should see or do if a sync fails.",
+        },
+        {
+          question: "Can you improve existing software or migrate our data?",
+          answer:
+            "Yes. We start by reviewing the current code, workflows and data. If data needs to move, we agree which records and fields are in scope, how to validate them and how to schedule the cutover before migration work begins.",
+        },
+        {
+          question:
+            "Who owns the source code, and what do we receive at handover?",
+          answer:
+            "You receive the agreed custom source code, documentation and access defined in your project scope. Third-party services and licensed components follow their own terms. Ongoing maintenance can be scoped separately.",
+        },
+        {
+          question:
+            "What is the difference between custom software and SaaS development?",
+          answer:
+            "This custom software service focuses on systems that run a business workflow, such as approvals, case handling or order operations. SaaS development is the closer fit when you are building a subscription product that serves multiple customer organizations and needs onboarding, billing and separate customer workspaces.",
+        },
+        {
+          question: "Can AI be part of a custom software project?",
+          answer:
+            "Yes. We can scope AI features for tasks such as summarizing documents or drafting replies when they fit the workflow. Discovery defines which sources the feature can use, when a person reviews its output and how it will be tested.",
         },
       ],
-      faqEyebrow: "Custom software FAQs",
-      faqHeadline: "Questions about commissioning a build",
-      faqCtaLabel: "Discuss Custom Software",
+      faqHeadline: "Custom Software Development FAQs",
+      faqCtaLabel: "Discuss Your Software Project",
       faqCtaHref: enquiry("Software Development"),
     }),
   },

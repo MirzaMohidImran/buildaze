@@ -23,15 +23,15 @@ function enquiry(service: string, problem?: string) {
  * Voice Agents remain on `/voice-agent`; other leaves nest under this hub.
  */
 export const aiPageContent: ServicePageContent = {
-  metaTitle: "AI Development Services: Chatbots, RAG & Automation | Buildaze",
+  metaTitle: "Conversational AI & Custom AI Development | Buildaze",
   metaDescription:
-    "Custom AI development for businesses: AI apps, chatbots, voice agents, RAG and workflow automation. Scoped, tested and handed over. Talk to our team.",
+    "Buildaze builds conversational AI assistants, AI chatbots and custom LLM applications connected to your data, with clear scope and documented handover.",
   ogImage: "/og/ai-development-og.png",
   eyebrow: "Applications, conversations, knowledge and automation",
-  headline: "AI development services built around your business.",
+  headline: "Conversational AI and Custom AI Development Services",
   subheadline:
-    "Have a product idea, buried documents, repetitive work or too many routine questions? Identify where AI can help, choose the right owner — including RAG and knowledge systems under Custom AI Solutions — and define a build you can evaluate.",
-  ctaLabel: "Discuss Your AI Use Case",
+    "Buildaze designs and builds conversational AI assistants, AI chatbots and workflow automation that work with your data, your systems and your team's review process.",
+  ctaLabel: "Discuss Your AI Project",
   secondaryCtaLabel: "Explore AI Services",
 
   problems: {
@@ -49,10 +49,7 @@ export const aiPageContent: ServicePageContent = {
         description:
           "Define the user task, expected output and integrations before choosing architecture. Broader software builds may also involve Development.",
         serviceLabel: "AI Applications",
-        enquiryHref: enquiry(
-          "AI Applications",
-          "Product needs an AI feature",
-        ),
+        enquiryHref: enquiry("AI Applications", "Product needs an AI feature"),
       },
       {
         id: "text-questions",
@@ -85,10 +82,7 @@ export const aiPageContent: ServicePageContent = {
         description:
           "RAG (retrieval-augmented generation) uses your approved documents and systems to answer or draft — with source design, permissions, citations, freshness and evaluation owned by Custom AI Solutions.",
         serviceLabel: "Custom AI Solutions",
-        enquiryHref: enquiry(
-          "Custom AI Solutions",
-          "Knowledge buried in documents",
-        ),
+        enquiryHref: enquiry("Custom AI Solutions", "Knowledge buried in documents"),
       },
       {
         id: "repetitive-handoffs",
@@ -111,10 +105,7 @@ export const aiPageContent: ServicePageContent = {
         description:
           "Describe the users, the task and what “good” looks like. Discovery helps pick the simplest useful service without forcing every AI category.",
         serviceLabel: "Not Sure Yet",
-        enquiryHref: enquiry(
-          "Not Sure Yet",
-          "Not sure which AI service fits",
-        ),
+        enquiryHref: enquiry("Not Sure Yet", "Not sure which AI service fits"),
       },
     ],
     closingTitle: "Need ordinary software without AI?",
@@ -495,11 +486,68 @@ export const aiPageContent: ServicePageContent = {
     ],
   },
 
-  overviewTitle: "What AI development includes",
+  overviewTitle: "What custom AI development covers",
   overview: [
-    "AI development covers applications, chatbots, voice agents, custom knowledge/document solutions and business automation.",
-    "RAG and knowledge systems are owned by Custom AI Solutions: approved sources, permissions, retrieval, citations where useful and evaluation against representative cases.",
-    "LLM integrations, document intelligence, internal copilots and scoped AI workflow agents appear under the owner that matches the deliverable — not as thin synonym pages.",
+    "Custom AI development is the design and build of AI features or assistants around your own data, workflows and risk requirements, rather than adding a generic chatbot to your site. It covers use-case scoping, conversation and workflow design, model and data integration, testing on real examples, deployment and handover.",
+    "Conversational AI assistants answer questions, complete tasks and hand over to a person when a request needs judgment. We design what the assistant may do, which sources it can use and how its answers are reviewed, so the result fits a real workflow.",
+    [
+      "Our work includes AI chatbots, support and review copilots, voice agents and automation for enquiries and repetitive work. If the AI is the core of a subscription product, see our ",
+      {
+        type: "link",
+        href: "/services/saas-development",
+        label: "SaaS development services",
+      },
+      ". If it supports an internal workflow, see our ",
+      {
+        type: "link",
+        href: "/services/development/custom-software",
+        label: "custom software development services",
+      },
+      ".",
+    ],
+  ],
+  overviewBlocks: [
+    {
+      title: "What we build",
+      items: [
+        [
+          {
+            type: "link",
+            href: "/services/ai-development/ai-chatbots",
+            label: "Conversational AI assistants and AI chatbots",
+          },
+          " for support and enquiries",
+        ],
+        [
+          "AI copilots that help agents or reviewers work from live account data or documents",
+        ],
+        [
+          { type: "link", href: "/voice-agent", label: "AI voice agents" },
+          " for calls and enquiries",
+        ],
+        ["LLM assistants that work from your approved documents and internal systems"],
+        ["Workflow automation for enquiries and repetitive tasks"],
+        ["Human review and escalation paths for sensitive requests"],
+      ],
+    },
+    {
+      title: "What you receive",
+      items: [
+        ["A scoped use case with success measures agreed up front"],
+        ["Conversation and workflow design, including escalation to a person"],
+        ["A working assistant connected to the agreed systems"],
+        ["Testing on realistic requests before launch"],
+        ["Documentation and a practical handover"],
+      ],
+    },
+    {
+      title: "When custom AI makes sense",
+      items: [
+        ["Repeat requests or reviews take up your team's time and follow clear rules."],
+        ["Answers must come from your own data, with source evidence or human review."],
+        ["A generic chatbot cannot reach the systems where the work happens."],
+      ],
+    },
   ],
   solutionsTitle: "AI services",
   solutions: [
@@ -548,61 +596,76 @@ export const aiPageContent: ServicePageContent = {
       description: "Access, documentation and operating notes as agreed.",
     },
   ],
-  relatedWorkIds: [
-    "support-copilot",
-    "underwriting-copilot",
-    "catalog-intelligence",
-  ],
+  relatedWorkIds: ["support-copilot", "underwriting-copilot", "catalog-intelligence"],
   faqEyebrow: "AI FAQs",
-  faqHeadline: "Questions before choosing an AI service",
+  faqHeadline: "Conversational AI and custom AI development questions, answered.",
   faqIntro: [
-    "Short answers about service choice, integrations and when AI is unnecessary.",
+    "Short answers about conversational AI, integrations, delivery and ownership.",
   ],
   faqs: [
     {
-      question: "Which AI service do I need?",
+      question: "What is conversational AI development?",
       answer:
-        "Start with the problem and the person using the solution. An application, chatbot, voice agent, knowledge/RAG system or workflow may be the right fit; discovery helps define the simplest useful scope.",
+        "Conversational AI development is the design and build of assistants that understand natural-language requests, respond in context and complete tasks across text or voice. It typically covers use-case scoping, conversation design, language-model integration, connection to business systems, testing and launch.",
     },
     {
-      question: "Can AI be added to our existing systems?",
+      question: "What is the difference between a chatbot and conversational AI?",
       answer:
-        "That depends on available APIs, access, data quality and the feature you need. The integration scope should be assessed before a build is promised.",
+        "A basic chatbot follows fixed rules or decision trees. Conversational AI uses language models to understand varied phrasing and respond in context. Many projects combine both, with rules for sensitive steps and AI for understanding and drafting.",
     },
     {
-      question: "Do we need AI for every workflow?",
+      question: "How much does custom AI development cost?",
       answer:
-        "No. Some tasks are better handled with ordinary rules and integrations. Use AI where it adds value to the task rather than making the workflow more complicated.",
+        "Cost depends on the use case, how many systems the assistant connects to, the quality and format of your data, the review and escalation rules, and the testing needed before launch. We agree scope and cost after reviewing those factors with you, so the budget matches a defined first release.",
     },
     {
-      question: "Where do RAG and internal copilots fit?",
+      question: "How long does an AI assistant project take?",
       answer:
-        "RAG (retrieval over approved sources — not automatic model training) and document-intelligence systems are owned by Custom AI Solutions, including permissions, citations where useful and evaluation. Product interfaces may also involve AI Applications. Chatbots can retrieve approved documents when that is in scope, but deep knowledge-pipeline work still belongs on Custom AI Solutions.",
+        "Timeline depends on the number of systems involved, the state of your data, the review process and how much testing the use case needs. A focused single-workflow assistant is planned differently from a multi-system rollout. We agree milestones once the scope is clear.",
     },
     {
-      question: "Is a chatbot the same as a custom AI solution?",
+      question: "Can the assistant connect to our existing systems and data?",
       answer:
-        "No. A chatbot is a conversation channel with routing and handoff. A custom AI solution designs the knowledge system behind answers or drafts — sources, retrieval, permissions and evaluation. Some projects need both.",
+        "Yes, when your tools provide suitable APIs or another supported way to share data. We agree which sources the assistant can use, what it may do with them and what it should do when information is missing or a system is unavailable.",
     },
     {
-      question: "How much does AI development cost?",
+      question: "How do you reduce wrong or made-up answers?",
       answer:
-        "Cost depends on scope: a focused chatbot, a product feature, a RAG system or a broader automation programme each land differently. TODO: publish an approved starting range or typical package prices if the owner wants public figures — until then, enquire for a written estimate after discovery.",
+        "We limit the assistant to the sources and actions you approve, test it on realistic requests and design review or escalation for sensitive cases. No AI system is error-free, so the design focuses on making mistakes visible and easy to correct.",
     },
     {
-      question: "How long does it take to build an AI chatbot?",
+      question: "How do you handle data privacy and security?",
       answer:
-        "A bounded chatbot over approved content can often move from discovery to a testable build in weeks; multi-channel, deep retrieval or complex handoff extends that. Timeline is written after we know knowledge readiness, channels and integrations — not before.",
+        "We agree what data the assistant may access before the build and design access and review around it. Specific privacy or compliance requirements are identified at the start so they are reflected in the scope.",
     },
     {
-      question: "RAG vs fine-tuning: which do I need?",
+      question: "Do you build AI voice agents?",
       answer:
-        "Most business knowledge problems start with RAG — retrieving from approved sources with permissions and evaluation. Fine-tuning changes model behaviour and is a separate, narrower decision when retrieval alone cannot meet the task. We recommend starting with the simplest approach that can be evaluated.",
+        "Yes. You can try our AI voice agent demo, and we can scope a voice agent for enquiries or support when it fits your workflow.",
+      answerParts: [
+        "Yes. You can try our ",
+        { type: "link", href: "/voice-agent", label: "AI voice agent demo" },
+        ", and we can scope a voice agent for enquiries or support when it fits your workflow.",
+      ],
     },
     {
-      question: "Is my business data safe?",
+      question: "Do we own what you build?",
       answer:
-        "We only use the systems and documents you authorize for the engagement, and we keep sensitive credentials out of the public contact form. TODO: confirm the public data-handling / retention policy wording the owner wants published (DPA, hosting regions, subprocessors) before stating stronger compliance claims.",
+        "Ownership is set out in your project agreement. You receive the code, documentation and access defined in your project scope. Third-party AI services and models follow their own terms.",
+    },
+    {
+      question: "Can AI features be added to an existing product or software?",
+      answer:
+        "Yes, when the product exposes the data and actions the AI feature needs. We review how the feature fits your existing workflow before scoping the build. If the AI is the core of a new subscription product, see our SaaS development services.",
+      answerParts: [
+        "Yes, when the product exposes the data and actions the AI feature needs. We review how the feature fits your existing workflow before scoping the build. If the AI is the core of a new subscription product, see our ",
+        {
+          type: "link",
+          href: "/services/saas-development",
+          label: "SaaS development services",
+        },
+        ".",
+      ],
     },
   ],
   faqClosingTitle: "Still choosing a starting point?",

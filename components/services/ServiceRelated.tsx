@@ -45,7 +45,8 @@ export function ServiceRelated({
           as="h2"
           id="service-related-heading"
           text={
-            service.id === "development"
+            service.page.relatedServicesTitle ??
+            (service.id === "development"
               ? "Specialist development paths."
               : service.id === "digital-marketing"
                 ? "Digital marketing service pages."
@@ -59,7 +60,7 @@ export function ServiceRelated({
                         ? "Design service destinations."
                         : service.id.startsWith("design-")
                           ? "Related design and delivery paths."
-                          : "Often paired with this work."
+                          : "Often paired with this work.")
           }
           className="text-h2 mt-10 max-w-[640px] font-semibold text-white"
         />
@@ -79,7 +80,8 @@ export function ServiceRelated({
                   {item.name}
                 </span>
                 <span className="mt-3 flex-1 text-[14.5px] leading-relaxed text-mist-2 group-hover:text-mist">
-                  {item.oneLiner}
+                  {service.page.relatedServiceDescriptions?.[item.id] ??
+                    item.oneLiner}
                 </span>
                 <span className="mt-8 inline-flex items-center gap-2 text-[14px] font-medium text-mist transition-colors group-hover:text-white">
                   Explore {item.shortName}

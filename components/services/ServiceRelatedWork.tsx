@@ -15,9 +15,10 @@ export function ServiceRelatedWork({
   service: Service;
   sectionIndex?: string;
 }) {
-  const studies = caseStudies.filter((c) =>
-    service.page.relatedWorkIds.includes(c.id),
-  );
+  const { page } = service;
+  const studies = page.relatedWorkIds
+    .map((id) => caseStudies.find((c) => c.id === id))
+    .filter((c): c is (typeof caseStudies)[number] => Boolean(c));
 
   if (studies.length === 0) return null;
 
@@ -32,7 +33,7 @@ export function ServiceRelatedWork({
           <RevealText
             as="h2"
             id="service-work-heading"
-            text="Shipped in this discipline."
+            text={page.relatedWorkTitle ?? "Shipped in this discipline."}
             className="text-h2 max-w-[640px] font-semibold text-white"
           />
           <Reveal delay={0.15}>
@@ -41,7 +42,7 @@ export function ServiceRelatedWork({
               className="group inline-flex items-center gap-2 text-[15px] font-medium text-mist transition-colors hover:text-white"
             >
               <span className="border-b border-line-strong pb-0.5 group-hover:border-accent">
-                View all work
+                {page.relatedWorkCtaLabel ?? "View all work"}
               </span>
               <svg aria-hidden width="12" height="12" viewBox="0 0 14 14" fill="none" className="text-accent transition-transform group-hover:translate-x-0.5">
                 <path d="M1 7h11M8 2.5 12.5 7 8 11.5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
@@ -70,7 +71,9 @@ export function ServiceRelatedWork({
                   <h3 className="mt-4 text-[22px] font-medium tracking-tight text-white transition-colors group-hover:text-accent-soft">
                     {study.name}
                   </h3>
-                  <p className="mt-3 text-[14.5px] leading-relaxed text-mist">{study.challenge}</p>
+                  <p className="mt-3 text-[14.5px] leading-relaxed text-mist">
+                    {page.relatedWorkDescriptions?.[study.id] ?? study.challenge}
+                  </p>
                   <div className="mt-6 flex items-baseline gap-3 border-l-2 border-accent pl-4">
                     <span className="text-[28px] font-semibold tracking-tight text-accent-soft">
                       {study.outcome.value}

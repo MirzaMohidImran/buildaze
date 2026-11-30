@@ -7,9 +7,7 @@ import { digitalMarketingLeaves } from "./digital-marketing-leaves";
 import { shopifyLeaves } from "./shopify-leaves";
 import { shopifyPageContent } from "./shopify-page";
 
-export type ServiceFaqAnswerPart =
-  | string
-  | { type: "link"; href: string; label: string };
+export type ServiceFaqAnswerPart = string | { type: "link"; href: string; label: string };
 
 export interface ServiceFaq {
   question: string;
@@ -19,9 +17,14 @@ export interface ServiceFaq {
   answerParts?: ServiceFaqAnswerPart[];
 }
 
-export type ServiceBodyInline =
-  | string
-  | { type: "link"; href: string; label: string };
+export type ServiceBodyInline = string | { type: "link"; href: string; label: string };
+
+export interface ServiceOverviewBlock {
+  title: string;
+  level?: "h2" | "h3";
+  paragraphs?: ServiceBodyInline[][];
+  items?: ServiceBodyInline[][];
+}
 
 export interface ServiceDetailSection {
   id: string;
@@ -117,6 +120,8 @@ export interface ServiceProblem {
   serviceLabel?: string;
   /** Deep link into the Shopify enquiry with problem context. */
   enquiryHref?: string;
+  /** Optional CTA label for the problem card link. Defaults to "Discuss this situation". */
+  ctaLabel?: string;
 }
 
 export interface ServiceProblemsContent {
@@ -344,6 +349,8 @@ export interface ServicePageContent {
   overviewTitle: string;
   /** Plain paragraphs, or inline parts when a paragraph needs links. */
   overview: Array<string | ServiceBodyInline[]>;
+  /** Optional page-specific blocks rendered with the existing overview styles. */
+  overviewBlocks?: ServiceOverviewBlock[];
   /**
    * Optional long-form body sections (H2 + paragraphs) for detail pages
    * that need more depth than the short overview block.
@@ -367,15 +374,38 @@ export interface ServicePageContent {
   solutionsTitle: string;
   solutions: string[];
   deliverables: string[];
+  /** Optional heading above key deliverables. Defaults to "Key deliverables". */
+  deliverablesHeading?: string;
   included: string[];
+  /** Optional heading above included items. Defaults to "What's included". */
+  includedHeading?: string;
+  /** Optional third list in the existing deliverables section. */
+  extraListHeading?: string;
+  extraListItems?: string[];
   stackTags: string[];
   ctaLabel: string;
   /** Optional secondary hero CTA label. Defaults to "See related work". */
   secondaryCtaLabel?: string;
+  /** Optional process section H2. Defaults to "From idea to production." */
+  processTitle?: string;
   /** Process on this page */
   process: ServicePhase[];
   /** Related case study ids from work.ts */
   relatedWorkIds: string[];
+  /** Optional related-work section H2. */
+  relatedWorkTitle?: string;
+  /** Optional work-index CTA label. Defaults to "View all work". */
+  relatedWorkCtaLabel?: string;
+  /** Optional per-case description overrides keyed by case study id. */
+  relatedWorkDescriptions?: Record<string, string>;
+  /** Optional related-services section H2. */
+  relatedServicesTitle?: string;
+  /** Optional per-related-service description overrides keyed by service id. */
+  relatedServiceDescriptions?: Record<string, string>;
+  /** Optional contact section heading / intro / work-link label. */
+  contactHeading?: string;
+  contactIntro?: string;
+  contactWorkLabel?: string;
   faqs: ServiceFaq[];
   /** Optional FAQ section framing (Shopify-style sales FAQ). */
   faqEyebrow?: string;
@@ -561,17 +591,44 @@ const legacyServices: Service[] = [
     cta: "Explore SaaS Development",
     relatedServiceIds: ["development", "web", "ai", "ecommerce"],
     page: {
-      metaTitle: "SaaS Development Services | Buildaze",
+      metaTitle: "Custom SaaS Development Services | Buildaze",
       metaDescription:
-        "Buildaze designs and ships multi-tenant SaaS products with Stripe billing, RBAC, analytics and operational tooling — fixed scope, weekly demos, full code ownership.",
-      headline: "SaaS Development Services for Scalable Products",
+        "We build custom multi-tenant SaaS products with Stripe billing, role-based access and admin tools. Fixed scope, weekly demos and full code ownership.",
+      headline: "Custom SaaS Development Services for Scalable Products",
       subheadline:
         "Multi-tenancy, billing, permissions and dashboards designed early — so the product can grow without a painful rebuild.",
-      overviewTitle: "What SaaS development covers",
+      overviewTitle: "What custom SaaS development covers",
       overview: [
+        "Custom SaaS development is the design and build of a subscription software product around your own business case, rather than configuring an off-the-shelf tool. It covers multi-tenant data architecture, authentication, subscription billing, role-based permissions, dashboards and deployment.",
         "Building a SaaS product is not the same as building a website. You need tenancy that isolates customer data correctly, billing that handles upgrades and failed payments, permissions that scale past the first admin, and dashboards that show what the business is doing.",
         "We make those architecture choices early. Data models for multi-tenancy from day one, Stripe webhooks so billing state stays aligned with your database, and admin tools your team can use after launch.",
         "You get weekly demos, written scope and full code ownership — a product ready for real users, not a prototype that breaks when two customers edit the same record.",
+        [
+          "If you need software that runs your own team's workflows, such as approvals or internal tools, rather than a product for multiple customer organizations, see our ",
+          {
+            type: "link",
+            href: "/services/development/custom-software",
+            label: "custom software development services",
+          },
+          ".",
+        ],
+      ],
+      overviewBlocks: [
+        {
+          title: "When custom SaaS development makes sense",
+          level: "h3",
+          items: [
+            [
+              "You are launching a B2B subscription product that serves multiple customer organizations.",
+            ],
+            [
+              "A prototype or no-code build is reaching its limits on permissions, billing or data isolation.",
+            ],
+            [
+              "You want billing, roles and admin tools designed early instead of added after launch.",
+            ],
+          ],
+        },
       ],
       solutionsTitle: "The architecture decisions that determine scale",
       solutions: [
@@ -585,7 +642,7 @@ const legacyServices: Service[] = [
       deliverables: [
         "Multi-tenant data architecture with proper tenant isolation",
         "Stripe billing: subscriptions, upgrades, failed payments, webhooks",
-        "RBAC with organisation-level permissions",
+        "RBAC with organization-level permissions",
         "Admin dashboard with user management and usage analytics",
       ],
       included: [
@@ -593,6 +650,15 @@ const legacyServices: Service[] = [
         "Auth system (JWT / OAuth / SSO-ready)",
         "Stripe billing integration & webhook handlers",
         "Frontend dashboard (Next.js / React)",
+      ],
+      extraListHeading: "What affects the cost",
+      extraListItems: [
+        "Tenancy model and data isolation requirements",
+        "Billing complexity, such as plans, upgrades and usage metering",
+        "Number of user roles and permission levels",
+        "Integrations and any data migration",
+        "Security and compliance requirements",
+        "How much belongs in the first release",
       ],
       stackTags: [
         "Next.js",
@@ -628,11 +694,22 @@ const legacyServices: Service[] = [
         },
       ],
       relatedWorkIds: ["support-copilot", "underwriting-copilot"],
+      faqHeadline: "Custom SaaS development questions, answered.",
       faqs: [
+        {
+          question: "What is custom SaaS development?",
+          answer:
+            "Custom SaaS development is the design and build of a subscription software product around your own business case, rather than configuring an off-the-shelf tool. It typically covers multi-tenant data architecture, authentication, subscription billing, role-based permissions, dashboards and deployment.",
+        },
         {
           question: "What's included in SaaS development services?",
           answer:
             "Product planning, architecture, multi-tenant data modeling, authentication, billing, permissions, dashboards, deployment and operational tooling.",
+        },
+        {
+          question: "How much does custom SaaS development cost?",
+          answer:
+            "Cost depends on the tenancy model, billing complexity, number of user roles, integrations, security requirements and how much belongs in the first release. Our discovery phase produces a written spec with an ERD, API contracts and a cost model, so the budget is agreed against a defined scope.",
         },
         {
           question: "How long does it take to build a SaaS MVP?",
@@ -648,6 +725,44 @@ const legacyServices: Service[] = [
           question: "Do we own the code and infrastructure after launch?",
           answer:
             "Yes. You get repos, deployment access, documentation, credentials and the production codebase — your team owns the product after launch.",
+        },
+        {
+          question: "Which technology stack do you use for SaaS products?",
+          answer:
+            "Our SaaS builds commonly use Next.js, React, Node.js, PostgreSQL, Supabase and Stripe, with JWT, OAuth or SSO-ready authentication. The final stack depends on your product, your team and your hosting requirements.",
+        },
+        {
+          question: "How do you handle security and tenant data isolation?",
+          answer:
+            "We design tenant isolation at the data layer and add role-based access control with organization-level permissions. If you have security or compliance requirements, we identify them in discovery so they are reflected in the scope.",
+        },
+        {
+          question: "What is the difference between custom SaaS and custom software?",
+          answer:
+            "Custom SaaS development is the closer fit for a subscription product that serves multiple customer organizations. If you need software to run your own team's workflows, such as approvals, case handling or internal tools, see our custom software development services.",
+          answerParts: [
+            "Custom SaaS development is the closer fit for a subscription product that serves multiple customer organizations. If you need software to run your own team's workflows, such as approvals, case handling or internal tools, see our ",
+            {
+              type: "link",
+              href: "/services/development/custom-software",
+              label: "custom software development services",
+            },
+            ".",
+          ],
+        },
+        {
+          question: "Can AI features be part of a SaaS product?",
+          answer:
+            "Yes. We can plan AI-ready product surfaces into the architecture when they fit the product, for example assistants or drafted replies. See our AI development services for conversational agents and automation.",
+          answerParts: [
+            "Yes. We can plan AI-ready product surfaces into the architecture when they fit the product, for example assistants or drafted replies. See our ",
+            {
+              type: "link",
+              href: "/services/ai-development",
+              label: "AI development services",
+            },
+            " for conversational agents and automation.",
+          ],
         },
       ],
     },
@@ -1017,22 +1132,15 @@ export function getServiceById(id: string): Service | undefined {
 }
 
 export function getServiceByPath(pathname: string): Service | undefined {
-  const normalized = pathname.endsWith("/") && pathname !== "/"
-    ? pathname.slice(0, -1)
-    : pathname;
+  const normalized =
+    pathname.endsWith("/") && pathname !== "/" ? pathname.slice(0, -1) : pathname;
   return services.find(
-    (s) =>
-      s.path === normalized ||
-      (!s.path && `/services/${s.slug}` === normalized),
+    (s) => s.path === normalized || (!s.path && `/services/${s.slug}` === normalized),
   );
 }
 
 /** Slugs served by `/services/[slug]` — excludes top-level specialist pages. */
-export const serviceSlugs = services
-  .filter((s) => !s.path)
-  .map((s) => s.slug);
+export const serviceSlugs = services.filter((s) => !s.path).map((s) => s.slug);
 
 /** All public service paths for sitemap / redirects. */
-export const servicePublicPaths = services.map(
-  (s) => s.path ?? `/services/${s.slug}`,
-);
+export const servicePublicPaths = services.map((s) => s.path ?? `/services/${s.slug}`);

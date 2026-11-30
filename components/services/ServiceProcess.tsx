@@ -21,7 +21,7 @@ export function ServiceProcess({
         <RevealText
           as="h2"
           id="service-process-heading"
-          text="From idea to production."
+          text={page.processTitle ?? "From idea to production."}
           className="text-h2 mt-10 max-w-[640px] font-semibold text-white"
         />
 

@@ -43,7 +43,7 @@ function ProblemCardBody({ problem }: { problem: ServiceProblem }) {
           data-analytics={`shopify-problem-${problem.id ?? problem.index}`}
           className="mt-auto inline-flex items-center gap-2 pt-6 text-[14px] font-medium text-accent-soft transition-colors hover:text-white"
         >
-          Discuss this situation
+          {problem.ctaLabel ?? "Discuss this situation"}
           <span aria-hidden>→</span>
         </Link>
       )}

@@ -24,6 +24,7 @@ export function ContactInvite({
   sectionIndex = "09",
   heading = "Tell us what you need to build or improve.",
   intro = "Share a few project details. You do not need a finished specification to start.",
+  workLinkLabel = "Want to see how we work? Explore our projects.",
   service,
   capability,
   source = "contact-invite",
@@ -32,6 +33,8 @@ export function ContactInvite({
   sectionIndex?: string;
   heading?: string;
   intro?: string;
+  /** Optional label for the /work link under the form. */
+  workLinkLabel?: string;
   /** @deprecated Kept for call-site compatibility; CTA now embeds the form. */
   ctaLabel?: string;
   service?: string;
@@ -95,7 +98,7 @@ export function ContactInvite({
             href="/work"
             className="text-[14px] font-medium text-accent-soft underline-offset-2 hover:underline"
           >
-            Want to see how we work? Explore our projects.
+            {workLinkLabel}
           </Link>
         </div>
       </div>
