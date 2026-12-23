@@ -1,0 +1,23 @@
+/* ==========================================================================
+   SEO blocks shared by service categories (quick answer + guide)
+   ========================================================================== */
+.seo-answer { margin-top: clamp(28px, 4vw, 56px); }
+.seo-answer__in { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.4fr); gap: clamp(20px, 3vw, 48px); padding: clamp(24px, 3vw, 40px); border-radius: var(--radius); border: 1px solid var(--line); background: var(--ink-2); }
+.seo-answer__q .mono { display: inline-block; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--primary); margin-bottom: 12px; }
+.seo-answer__q h2 { font-size: clamp(24px, 2.4vw, 36px); line-height: 1.08; letter-spacing: -.035em; font-weight: 600; }
+.seo-answer__a { font-size: clamp(16px, 1.25vw, 19px); line-height: 1.55; color: var(--paper); }
+.seo-answer__f { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 20px; border-top: 1px solid var(--line); }
+.seo-answer__f li { display: flex; flex-direction: column; gap: 4px; }
+.seo-answer__f b { font-size: clamp(18px, 1.6vw, 24px); letter-spacing: -.03em; color: var(--primary); }
+.seo-answer__f .mono { font-size: 10.5px; letter-spacing: .05em; text-transform: uppercase; color: var(--paper-2); }
+@media (max-width: 860px) { .seo-answer__in { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .seo-answer__f { grid-template-columns: 1fr; } }
+
+.seo-guide { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.seo-guide__c { padding: clamp(22px, 2.6vw, 34px); display: flex; flex-direction: column; gap: 12px; }
+.seo-guide__c > .mono { font-size: 11px; color: var(--primary); letter-spacing: .06em; }
+.seo-guide__c h3 { font-size: clamp(20px, 1.7vw, 26px); letter-spacing: -.035em; line-height: 1.15; }
+.seo-guide__c p { color: var(--paper-2); font-size: 16px; line-height: 1.65; }
+.seo-guide__c p a { color: var(--paper); }
+.seo-guide__c:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 860px) { .seo-guide { grid-template-columns: 1fr; } }

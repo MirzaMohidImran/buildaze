@@ -1,0 +1,131 @@
+# BUILDAZE
+
+> BUILDAZE is a design, development, AI and Shopify agency. We build and grow Shopify stores for brands in the US, UK, Australia, Europe, the UAE, Singapore and Malaysia. Work is quoted to scope (fixed scope preferred, hourly available, terms apply). Every Shopify enquiry can start with 3 free fixes from a Shopify developer.
+
+Contact: team@buildaze.com
+
+## About BUILDAZE
+
+- Founded in 2019 as a solo design studio (UI/UX, graphic design, illustration, video editing).
+- Added web development, app development and custom software around 2020–21, Shopify services in 2022–23 (Shopify Partner, now Gold tier), AI services in 2023–24, and digital marketing after that.
+- 500+ projects delivered since 2019 across design, development, Shopify, AI and digital marketing. Design and Shopify make up most of them.
+- 300+ of these are Shopify projects.
+- Five service pillars: Design, Development, Shopify, AI, Digital Marketing.
+- Core team: Mohid Imran, Ahsan Naeem, Saalik Khan.
+- Design work is done with sister studio WERK.studio (https://officewerk.studio/).
+- Serves small, growing and established or enterprise businesses. Mission: make clients' businesses easier, smoother and more profitable by solving real problems.
+- Contact: team@buildaze.com · call, text or WhatsApp +1 (415) 294-6773 · https://www.buildaze.com/contact
+- About page: https://www.buildaze.com/about
+
+## Our products
+- Aiva: AI voice agent that answers calls, qualifies leads and books appointments. https://www.buildaze.com/ai-voice-agent
+- AzeCampus: school management system (web and mobile app) that connects parents, teachers, students and the head teacher in one place.
+- Product Harbor: web scraping tool for collecting and organising product data.
+- Sales Forge: BUILDAZE's own Shopify app.
+- MOBUXE: BUILDAZE's own mobile-first Shopify theme. A preview is available; contact BUILDAZE to buy it.
+
+## Shopify services
+
+- [Shopify agency hub](https://www.buildaze.com/shopify-growth-agency): All Shopify services, real store work and how projects run.
+- [Shopify agency UK](https://www.buildaze.com/shopify-growth-agency/uk): Shopify design, development, Plus, SEO and CRO for UK brands, set up for UK shoppers.
+- [Shopify agency New York](https://www.buildaze.com/shopify-growth-agency/us/new-york): Shopify experts and developers for NYC fashion, beauty and DTC brands; NY sales tax (incl. clothing under $110 exemption), same-day delivery, Eastern-time calls.
+- [Shopify agency Los Angeles](https://www.buildaze.com/shopify-growth-agency/us/los-angeles): Shopify experts and developers for LA beauty, wellness and fashion brands; California sales tax, CCPA/CPRA privacy and Prop 65 warnings, Pacific-time calls.
+- [Shopify agency Miami](https://www.buildaze.com/shopify-growth-agency/us/miami): Shopify experts and developers for Miami brands; English + Spanish stores, selling to Latin America with duties at checkout, Florida sales tax, Eastern-time calls.
+- [Shopify agency Canada](https://www.buildaze.com/shopify-growth-agency/canada): Shopify experts for Canadian brands: CAD pricing, provincial taxes, English and French stores, Shopify Plus and B2B.
+- [Shopify agency Australia](https://www.buildaze.com/shopify-growth-agency/australia): Shopify agency for Australian and New Zealand brands: Shopify SEO, website design, development, Shopify Plus and B2B, with AUD prices incl. GST, Afterpay and Zip, Australian Consumer Law returns, NZD market and calls in AU/NZ time zones. Portfolio includes two Australian brands.
+- [Agence Shopify France](https://www.buildaze.com/fr/agence-shopify): French-language page. Shopify agency for French brands: site creation, Shopify SEO, Shopify Plus, B2B and migration, with prices incl. VAT, pay in instalments, parcel-point delivery and GDPR/CNIL cookies.
+- [Shopify Agentur Deutschland](https://www.buildaze.com/de/shopify-agentur): German-language page. Shopify agency for German brands: Shopify shop creation ("Shopify Shop erstellen lassen"), Shopify SEO, Shopify Plus, B2B and migration from Shopware or WooCommerce, with prices incl. VAT, invoice payment (Kauf auf Rechnung), Packstation delivery, Impressum/AGB pages and GDPR cookies.
+- [Agencia Shopify España](https://www.buildaze.com/es/agencia-shopify): Spanish-language page. Shopify agency for Spanish brands: Shopify web design ("diseño web Shopify"), Shopify SEO, Shopify Plus, B2B and migration from WooCommerce or PrestaShop, with prices incl. IVA, Bizum and pay in instalments, pickup-point delivery, aviso legal and GDPR/AEPD cookies.
+- [Shopify bureau Nederland](https://www.buildaze.com/nl/shopify-bureau): Dutch-language page. Shopify agency for Dutch brands: "Shopify webshop laten maken", Shopify Plus, B2B, SEO and migration from Lightspeed or WooCommerce, with prices incl. btw, iDEAL and pay later, pickup-point delivery and GDPR cookies.
+- [Agenzia Shopify Italia](https://www.buildaze.com/it/agenzia-shopify): Italian-language page. Shopify agency for Italian brands: e-commerce creation on Shopify, Shopify SEO, Shopify Plus, B2B and migration, with prices incl. IVA, PayPal and pay in 3, pickup points, Partita IVA and GDPR cookies.
+- [Shopify byrå Sverige](https://www.buildaze.com/sv/shopify-byra): Swedish-language page. Shopify agency for Swedish brands: Shopify store builds, Shopify SEO, Shopify Plus, B2B and migration, with prices incl. moms, Klarna and Swish, parcel-point delivery and GDPR cookies.
+- [Shopify bureau Danmark](https://www.buildaze.com/da/shopify-bureau): Danish-language page. Shopify agency for Danish brands: Shopify webshops, Shopify SEO, Shopify Plus, B2B and migration from WooCommerce or DanDomain, with prices incl. moms, MobilePay and Dankort, parcel-shop delivery and GDPR cookies.
+- [Store design & development](https://www.buildaze.com/shopify-growth-agency/store-design-development): A custom store built around your brand and buyers.
+- [Store setup](https://www.buildaze.com/shopify-growth-agency/store-setup): A new store configured, stocked and ready to sell.
+- [Store redesign](https://www.buildaze.com/shopify-growth-agency/redesign): A fresh store without losing rankings or data.
+- [Theme development](https://www.buildaze.com/shopify-growth-agency/theme-development): Custom Online Store 2.0 themes and sections.
+- [Dropshipping store](https://www.buildaze.com/shopify-growth-agency/dropshipping-store): A supplier-connected store that looks like a brand.
+- [Shopify Plus](https://www.buildaze.com/shopify-growth-agency/shopify-plus): Plus builds, checkout extensions and automation.
+- [Headless & Hydrogen](https://www.buildaze.com/shopify-growth-agency/headless): A custom front end on Shopify's back end.
+- [B2B & wholesale](https://www.buildaze.com/shopify-growth-agency/b2b): Price lists, company accounts and net terms.
+- [Apps & integrations](https://www.buildaze.com/shopify-growth-agency/apps-integrations): Custom apps and ERP, CRM or 3PL connections.
+- [Migrations](https://www.buildaze.com/shopify-growth-agency/migrations): Move to Shopify with data, SEO and orders intact.
+- [International markets](https://www.buildaze.com/shopify-growth-agency/international-markets): Currencies, languages and Arabic RTL with Markets.
+- [Conversion rate optimization](https://www.buildaze.com/shopify-growth-agency/conversion-rate-optimization): Fix the leaks between visit and checkout.
+- [A/B testing](https://www.buildaze.com/shopify-growth-agency/ab-testing): Test changes on real traffic before you commit.
+- [Store audit](https://www.buildaze.com/shopify-growth-agency/audit): A clear list of what to fix first, and why.
+- [Shopify SEO](https://www.buildaze.com/shopify-growth-agency/seo): Technical, collection and product SEO that ranks.
+- [Speed & performance](https://www.buildaze.com/shopify-growth-agency/performance): Faster themes, lighter apps, better Core Web Vitals.
+- [Maintenance & support](https://www.buildaze.com/shopify-growth-agency/maintenance-support): A team on call for fixes, updates and changes.
+- [Hire a Shopify developer](https://www.buildaze.com/shopify-growth-agency/hire-shopify-developer): A dedicated developer working in your hours.
+- [Shopify consulting](https://www.buildaze.com/shopify-growth-agency/consulting): A senior second opinion and a 90-day plan.
+
+## AI services
+
+Buildaze builds AI on a client's own data and tools: it tests accuracy on real cases before launch, keeps a person in the loop for sensitive decisions, uses enterprise model APIs (OpenAI, Anthropic, Google or open-source) that don't train on client data, and hands over code, prompts and test sets to the client. Work starts with an assessment or a pilot on real data. Pricing is quoted to scope (fixed scope preferred, hourly available); no public price list.
+
+- [AI development services (hub)](https://www.buildaze.com/services/ai-development): AI development company for agents, chatbots, voice, document AI, automation and custom AI. Typical path: assessment (1–2 weeks), pilot (3–6 weeks), production (6–12 weeks).
+- [AI agent development](https://www.buildaze.com/services/ai-development/ai-agents): Custom AI agents (agentic AI) that plan steps, use CRM, email, calendars and databases, and finish tasks with spending limits, approval steps and a full action log.
+- [AI chatbot development](https://www.buildaze.com/services/ai-development/ai-chatbots): Custom AI chatbots for websites, WhatsApp, Slack and Teams that answer from the client's own content (RAG), cite sources and hand over to a person.
+- [AI consulting and strategy](https://www.buildaze.com/services/ai-development/ai-consulting): Fixed-scope AI readiness assessment that ranks use cases by value and effort, checks data readiness and delivers a roadmap; AI policy and team training on request.
+- [AI document processing](https://www.buildaze.com/services/ai-development/ai-document-processing): Intelligent document processing (IDP) for invoices, receipts, claims, contracts and forms; data extracted, validated and sent to accounting, ERP or databases, with human review for low-confidence fields.
+- [AI for ecommerce](https://www.buildaze.com/services/ai-development/ai-for-ecommerce): AI product search, recommendations, shopping assistants and catalogue enrichment for Shopify, Shopify Plus, WooCommerce and headless stores.
+- [AI integration services](https://www.buildaze.com/services/ai-development/ai-integration): Adds copilots, AI search, summaries and smart features to an existing app, SaaS or website without a rebuild; models stay swappable.
+- [AI workflow automation](https://www.buildaze.com/services/ai-development/ai-workflow-automation): AI automation agency work in n8n, Make, Zapier or custom code, with AI for reading, sorting and drafting steps, plus retries, alerts and logs.
+- [Custom AI development](https://www.buildaze.com/services/ai-development/custom-ai-development): Generative AI and LLM applications on company documents and data (RAG, fine-tuning when tests justify it), with access control and accuracy measured on an expert-agreed test set.
+- [Aiva AI voice agent](https://www.buildaze.com/ai-voice-agent): Answers phone calls, qualifies leads and books appointments.
+
+## Design services
+Design is where BUILDAZE started in 2019. Design work is delivered with sister studio WERK.studio and handed over ready to build.
+- [Design services (hub)](https://www.buildaze.com/services/design): Design agency for websites, UI/UX, apps, brands, graphics and illustration.
+- [Website design](https://www.buildaze.com/services/design/website-design): Marketing websites, landing pages and redesigns, mobile first and SEO-ready.
+- [UI/UX design](https://www.buildaze.com/services/design/ui-ux-design): UX audits, user research, flows, wireframes, prototypes and design systems.
+- [App design](https://www.buildaze.com/services/design/app-design): iOS, Android and cross-platform app design with prototypes and developer handover.
+- [Branding](https://www.buildaze.com/services/design/branding): Brand strategy, logo, colour, typography, tone of voice and brand guidelines.
+- [Graphic design](https://www.buildaze.com/services/design/graphic-design): Social, ads, pitch decks and print, per project or monthly.
+- [Illustration](https://www.buildaze.com/services/design/illustration): Custom brand, web and app illustration, icon sets and characters, with usage rights.
+
+## Development services
+
+Buildaze builds software around a client's users and workflows: written scope, weekly working releases, testing on real devices, and code, accounts and data handed over in the client's name, plus 30 days of support. Main stack: Next.js, React, Node.js, TypeScript, React Native, Flutter, PostgreSQL, Stripe; WordPress, Webflow and Shopify where they fit. Pricing is quoted to scope (fixed scope preferred, hourly available); no public price list.
+
+- [Software development services (hub)](https://www.buildaze.com/services/development): Software development company for websites, SaaS, MVPs, web apps, mobile apps, ecommerce and custom software.
+- [Web development](https://www.buildaze.com/services/development/web-development): Web development company building fast, SEO-ready business websites on WordPress, Webflow or Next.js with an editable CMS, redirects and GA4. Typical build 4–8 weeks.
+- [SaaS development](https://www.buildaze.com/services/development/saas-development): SaaS development services: multi-tenant products with sign-up, Stripe billing, roles, admin and analytics from v1; fixed scope for v1.
+- [MVP development](https://www.buildaze.com/services/development/mvp-development): MVP development for startups: smallest useful product launched in 6–12 weeks for a fixed price, with analytics.
+- [Web application development](https://www.buildaze.com/services/development/web-applications): Custom web apps such as client portals, booking systems, dashboards and internal tools, with roles and a clickable prototype first.
+- [Mobile app development](https://www.buildaze.com/services/development/app-development): Mobile app development company for iOS and Android using React Native, Flutter or native code, including App Store and Google Play submission.
+- [Ecommerce development](https://www.buildaze.com/services/development/ecommerce-development): Ecommerce development company for custom, headless and WooCommerce stores with B2B pricing, subscriptions, configurators and ERP sync.
+- [Custom software development](https://www.buildaze.com/services/development/custom-software): Custom software development company for internal tools, workflow systems, CRMs and ERP modules, quoted per module and run alongside the old process during the switch.
+
+## Digital marketing services
+
+Buildaze plans SEO, AI search, paid ads, social, email and CRO as one budget aimed at leads and sales. Tracking is fixed first, a baseline is recorded, and results are reported monthly in plain language against that baseline. Ad and analytics accounts stay in the client's name; media spend is paid directly to the platforms. No ranking, ROAS or lead-count guarantees. Pricing is quoted to scope (fixed scope preferred, hourly available); no public price list.
+
+- [Digital marketing services (hub)](https://www.buildaze.com/services/digital-marketing): Digital marketing agency for SEO, AI search, Google, Meta, LinkedIn and TikTok ads, email, CRO and analytics.
+- [SEO services](https://www.buildaze.com/services/digital-marketing/seo): SEO agency: technical SEO audit, keyword-to-page mapping, on-page fixes and content, implemented by in-house developers.
+- [Local SEO](https://www.buildaze.com/services/digital-marketing/local-seo): Local SEO services: Google Business Profile optimization, real reviews, citations and location pages for the map pack.
+- [AI search optimization](https://www.buildaze.com/services/digital-marketing/ai-search-optimization): AI SEO services, generative engine optimization (GEO) and answer engine optimization (AEO) for ChatGPT, Gemini, Perplexity and Google AI Overviews, tracked prompt by prompt.
+- [Content marketing and strategy](https://www.buildaze.com/services/digital-marketing/content-strategy): Content strategy, topic clusters and human-written SEO content planned around sales.
+- [Google Ads and PPC](https://www.buildaze.com/services/digital-marketing/google-ads): PPC agency: Google Ads Search, Shopping and Performance Max management with weekly search-term reviews.
+- [Meta Ads](https://www.buildaze.com/services/digital-marketing/meta-ads): Facebook and Instagram ads agency: weekly creative testing, pixel and Conversions API tracking.
+- [LinkedIn Ads](https://www.buildaze.com/services/digital-marketing/linkedin-ads): B2B LinkedIn ads: lead gen forms, document and thought leader ads, synced to HubSpot or Salesforce.
+- [TikTok Ads](https://www.buildaze.com/services/digital-marketing/tiktok-ads): TikTok ads agency: native short-form video, Spark Ads and creator content.
+- [Social media marketing](https://www.buildaze.com/services/digital-marketing/social-media-marketing): Social media strategy, content calendars, in-house design and community management.
+- [Email, SMS and automation](https://www.buildaze.com/services/digital-marketing/email-sms-marketing): Email marketing agency: Klaviyo and HubSpot flows, SMS, deliverability (SPF, DKIM, DMARC).
+- [Conversion rate optimization](https://www.buildaze.com/services/digital-marketing/conversion-rate-optimization): CRO agency: research, A/B testing and landing pages built by in-house design and development.
+- [Ecommerce growth marketing](https://www.buildaze.com/services/digital-marketing/ecommerce-growth-marketing): Ecommerce marketing agency for Shopify and online stores, planned around profit and customer value.
+- [Analytics and tracking](https://www.buildaze.com/services/digital-marketing/web-analytics-data-tracking): GA4 and Google Analytics consultant: GTM, conversion tracking, server-side tracking, consent mode and dashboards.
+
+## Proof from real projects
+
+- Shopify store rebuild: mobile Lighthouse score 28 to 91 (lab score).
+- Catalogue intelligence for an online store: add-to-cart up 12%.
+- Underwriting risk copilot (claims tooling): manual review time down 42%.
+- Support copilot in a SaaS support product: first-response time down 38%.
+- Selected Shopify stores from our portfolio: https://www.buildaze.com/work#shopify
+
+## Other services
+
+- [Design](https://www.buildaze.com/services/design)
+- [Aiva voice agent](https://www.buildaze.com/ai-voice-agent)
