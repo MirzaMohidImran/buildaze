@@ -1,6 +1,16 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   poweredByHeader: false,
+  async headers() {
+    return [{
+      source: '/:path*',
+      headers: [
+        { key: 'X-Content-Type-Options', value: 'nosniff' },
+        { key: 'X-Frame-Options', value: 'DENY' },
+        { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+      ],
+    }];
+  },
   // Old template URLs (about.html, work.html …) redirect to the new clean routes.
   async redirects() {
     return [
@@ -36,6 +46,10 @@ const nextConfig = {
       { source: '/resources/shopify-traffic-not-converting', destination: '/shopify-growth-agency/conversion-rate-optimization', permanent: true },
       { source: '/resources', destination: '/blog', permanent: true },
       { source: '/resources/:slug', destination: '/blog', permanent: true },
+      { source: '/shopify-growth-development-agency', destination: '/shopify-growth-agency', permanent: true },
+      { source: '/services/shopify', destination: '/shopify-growth-agency', permanent: true },
+      { source: '/blog/shopify-traffic-not-converting', destination: '/shopify-growth-agency/conversion-rate-optimization', permanent: true },
+      { source: '/blog/:slug', destination: '/blog', permanent: true },
       // Old Shopify sub-page slugs, merged into the new 19-page Shopify cluster.
       { source: '/shopify-growth-agency/checkout-optimization', destination: '/shopify-growth-agency/conversion-rate-optimization', permanent: true },
       { source: '/shopify-growth-agency/headless-b2b', destination: '/shopify-growth-agency/headless', permanent: true },
