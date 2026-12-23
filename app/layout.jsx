@@ -50,8 +50,9 @@ const ORG_LD = {
   ],
 };
 
-// Two names on purpose: the Vercel project already has the second one from the previous site.
-const W3F_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY || process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
+// The Web3Forms key is public by design (every visitor's browser sees it). The fallback keeps the
+// forms working when the host has no variable set, as on the previous site.
+const W3F_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY || process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || '2ac61a41-d28a-4059-8eb5-9f25bfd8ba2f';
 
 export const viewport = {
   width: 'device-width',
